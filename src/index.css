@@ -1,0 +1,106 @@
+/* ===== Body & Background ===== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #a8e6a2, #4caf50); /* green gradient */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* ===== Container Card ===== */
+.container {
+  background-color: #ffffffcc; /* semi-transparent white */
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+}
+
+/* ===== Headings ===== */
+h1, h2 {
+  margin-bottom: 20px;
+  color: #2e7d32; /* dark green text */
+}
+
+/* ===== Form Inputs ===== */
+.form input[type="email"],
+.form input[type="password"] {
+  width: 100%;
+  padding: 10px 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+/* ===== Password Eye Icon ===== */
+.password-field {
+  position: relative;
+  width: 100%;
+  margin: 10px 0;
+}
+
+.password-field input {
+  width: 100%;
+  padding: 10px 35px 10px 10px; /* space for the eye icon */
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  box-sizing: border-box; /* prevents resizing when toggling type */
+  font-size: 16px;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 20px;
+  color: #555;
+}
+
+/* ===== Radio Buttons ===== */
+.role-section {
+  text-align: left;
+  margin: 15px 0;
+}
+
+.role-section label {
+  display: block; /* each radio button on its own line */
+  margin-bottom: 6px;
+  font-size: 15px;
+}
+
+/* ===== Buttons ===== */
+button {
+  padding: 10px 20px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #3e8e41;
+}
+
+/* ===== Links ===== */
+a {
+  text-decoration: none;
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
